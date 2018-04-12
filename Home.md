@@ -9,3 +9,11 @@ Day 2:
 1. Fibonaaci/ otimized
 2. Davis staircase
 3. Permutation: https://introcs.cs.princeton.edu/java/home/
+
+Day 3:
+
+Linked list basics and recursion
+
+Day 4:
+Dynamic programming
+https://www.hackerrank.com/challenges/dynamic-programming-classics-the-longest-common-subsequence/problem
