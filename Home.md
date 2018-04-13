@@ -17,3 +17,6 @@ Linked list basics and recursion
 Day 4:
 Dynamic programming
 https://www.hackerrank.com/challenges/dynamic-programming-classics-the-longest-common-subsequence/problem
+
+Day 5:
+solve subset enumeration
