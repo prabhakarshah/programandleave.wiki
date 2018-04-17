@@ -22,5 +22,6 @@ Day 5:
 solve subset enumeration
 
 17april
-1. square of 1s maximum
-2. longest increasing subsquence
+1. square of 1s maximum [pl-5]
+2. longest increasing subsquence [pl-3]
+3. min cost path [pl-5]
