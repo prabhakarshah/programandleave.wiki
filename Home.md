@@ -20,3 +20,7 @@ https://www.hackerrank.com/challenges/dynamic-programming-classics-the-longest-c
 
 Day 5:
 solve subset enumeration
+
+17april
+1. square of 1s maximum
+2. longest increasing subsquence
