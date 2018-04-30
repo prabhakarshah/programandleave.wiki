@@ -10,3 +10,9 @@ minus method for tree genearation-recurence
 
 http://www.mat.unb.br/clausahm/area/AnAlg-07.2d/Referencias/HowToThinkAboutAlgorithms-Edmonds.pdf
 https://www.eecs.yorku.ca/~jeff/courses/3101/syllabus/Edmonds_FullProofs.pdf
+
+# Strings
+1. Revise KMP
+2. Tries
+3. Boyce MOore
+
