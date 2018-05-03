@@ -18,3 +18,6 @@ https://www.eecs.yorku.ca/~jeff/courses/3101/syllabus/Edmonds_FullProofs.pdf
 
 # Tries FB
 Contacts solution using tries didnot worked out; !! need to maintain count 
+
+# 5/3/2018
+Linked list; do problems from the problem set 6,7,8 ; one backtracking problem ; stretch - one problem from the 
