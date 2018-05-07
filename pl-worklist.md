@@ -21,3 +21,7 @@ Contacts solution using tries didnot worked out; !! need to maintain count
 
 # 5/3/2018
 Linked list; do problems from the problem set 6,7,8 ; one backtracking problem ; stretch - one problem from the 
+
+
+# 5/7/2018
+Reverse linked list recursively
