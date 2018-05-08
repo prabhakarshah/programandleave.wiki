@@ -25,3 +25,9 @@ Linked list; do problems from the problem set 6,7,8 ; one backtracking problem ;
 
 # 5/7/2018
 Reverse linked list recursively
+
+# 5/8/2018
+isGraphBipartite / leetcode <br/>
+Breadth First Search <br/>
+1. Two boolean array to store states : discovered and processed ; undiscovered -> discovered -> processed;
+discovered =  vertices has just been found ; processed = all the edges has been processed;
